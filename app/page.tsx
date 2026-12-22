@@ -84,6 +84,7 @@ const impactMetrics = [
 ];
 
 const iconSet = [Code2, Cpu, Layers3, Zap, Boxes, Smartphone];
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export default function Home() {
   return (
@@ -127,7 +128,7 @@ export default function Home() {
             <div className="portrait-frame">
               <div className="portrait-label"><span>AK / PROFILE</span><span>HUBLI · IN</span></div>
               <Image
-                src="/heroImg.png"
+                src={`${basePath}/heroImg.png`}
                 alt="Aneesh Kishor K — Software Engineer and MES Developer"
                 width={207}
                 height={460}
@@ -234,7 +235,7 @@ export default function Home() {
           {focusAreas.map((area) => (
             <article className="focus-card" data-reveal key={area.number}>
               <div className="focus-art">
-                <Image src={area.image} alt={area.alt} width={640} height={440} sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 360px" />
+                <Image src={`${basePath}${area.image}`} alt={area.alt} width={640} height={440} sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 360px" />
                 <span className="focus-number">{area.number}</span>
               </div>
               <div className="focus-content">
