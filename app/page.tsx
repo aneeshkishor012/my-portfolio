@@ -99,7 +99,7 @@ export default function Home() {
               <StatusChip />
               <span className="eyebrow">HUBLI, INDIA</span>
             </div>
-            <p className="eyebrow hero-kicker mb-5">ANEESH KISHOR K <span> / </span> FRONTEND ENGINEER · MES DEVELOPER</p>
+            <p className="eyebrow hero-kicker mb-5">ANEESH KISHOR K <span> / </span>MES DEVELOPER · SOFTWARE ENGINEER</p>
             <h1 className="hero-title">
               Interfaces<br />
               <span>for the</span><br />
@@ -128,7 +128,7 @@ export default function Home() {
               <div className="portrait-label"><span>AK / PROFILE</span><span>HUBLI · IN</span></div>
               <Image
                 src="/heroImg.png"
-                alt="Aneesh Kishor K — Frontend Engineer and MES Developer"
+                alt="Aneesh Kishor K — Software Engineer and MES Developer"
                 width={207}
                 height={460}
                 priority
@@ -168,7 +168,7 @@ export default function Home() {
           <div className="about-note" data-reveal>
             <span className="note-symbol">✳</span>
             <p>Useful software should feel simple to the people who depend on it — whether they&apos;re using a browser, a handheld device or a factory dashboard.</p>
-            <span className="eyebrow mt-5 block">FRONTEND ENGINEERING × INDUSTRY</span>
+            <span className="eyebrow mt-5 block">SOFTWARE ENGINEERING × INDUSTRY</span>
           </div>
         </div>
       </Section>
