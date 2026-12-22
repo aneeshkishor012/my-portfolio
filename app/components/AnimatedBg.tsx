@@ -1,19 +1,18 @@
 "use client";
-import React, { useEffect, useState, useMemo } from "react";
 import { motion } from "framer-motion";
-import Particles, { initParticlesEngine } from "@tsparticles/react";
+import Particles, {
+    ParticlesProvider,
+    type ParticlesPluginRegistrar,
+} from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
 import { useTheme } from "next-themes";
 
-function AnimatedBg() {
-    const [init, setInit] = useState(false);
-    const { theme } = useTheme();
+const initializeParticles: ParticlesPluginRegistrar = async (engine) => {
+    await loadSlim(engine);
+};
 
-    useEffect(() => {
-        initParticlesEngine(async (engine) => {
-            await loadSlim(engine);
-        }).then(() => setInit(true));
-    }, []);
+function AnimatedBg() {
+    const { theme } = useTheme();
 
     const isDark = theme === "dark";
     const colors = isDark
@@ -22,7 +21,7 @@ function AnimatedBg() {
 
     return (
         <div className="absolute inset-0 overflow-hidden z-0">
-            {init && (
+            <ParticlesProvider init={initializeParticles}>
                 <Particles
                     id="tsparticles"
                     className="absolute inset-0 -z-10"
@@ -37,7 +36,7 @@ function AnimatedBg() {
                         },
                     }}
                 />
-            )}
+            </ParticlesProvider>
             {[...Array(6)].map((_, i) => (
                 <motion.div
                     key={i}
