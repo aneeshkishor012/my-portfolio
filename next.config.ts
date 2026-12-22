@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 
-// Hosted on Vercel: no static export or base path needed.
-const nextConfig: NextConfig = {};
+const nextConfig: NextConfig = {
+  output: "export",
+};
 export default nextConfig;
