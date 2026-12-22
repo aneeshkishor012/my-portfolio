@@ -1,24 +1,32 @@
-"use client";
-
+import type { Metadata } from "next";
+import { Bricolage_Grotesque, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import { ThemeProvider } from "next-themes";
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
+import Providers from "./providers";
+import Header from "./components/Header";
+import Animations from "./components/Animations";
+
+const sans = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-body" });
+const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-code" });
+
+const description =
+  "Aneesh Kishor K is a Frontend Engineer working with React, TypeScript, Next.js and React Native, building responsive applications, real-time dashboards and manufacturing software.";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
+  title: "Aneesh Kishor K | Frontend Engineer & MES Developer",
+  description,
+  openGraph: { title: "Aneesh Kishor K | Frontend Engineer & MES Developer", description, type: "website" },
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className="transition-colors duration-500">
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          {/* ✅ Page Layout */}
-          <div className="flex flex-col min-h-screen bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-500 relative z-10"
-            style={{ backgroundColor: "var(--bg-color)", color: "var(--text-color)" }}
-          >
-            <Navbar />
-            <main className="flex-grow pt-24">{children}</main>
-            <Footer />
-          </div>
-        </ThemeProvider>
+    <html lang="en" suppressHydrationWarning className={`${sans.variable} ${mono.variable}`}>
+      <body>
+        <Providers>
+          <Header />
+          <main>{children}</main>
+          <Animations />
+        </Providers>
       </body>
     </html>
   );

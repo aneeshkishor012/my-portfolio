@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" fill="none">
+ <defs>
+  <linearGradient id="steel" x1="140" y1="120" x2="480" y2="350" gradientUnits="userSpaceOnUse"><stop stop-color="#2D6788"/><stop offset="1" stop-color="#16324B"/></linearGradient>
+  <linearGradient id="glow" x1="215" y1="105" x2="445" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#77E1F3"/><stop offset="1" stop-color="#6285FF"/></linearGradient>
+ </defs>
+ <ellipse cx="320" cy="372" rx="235" ry="30" fill="#42C8EC" opacity=".14"/>
+ <path d="m82 299 228-132 251 145-228 132L82 299Z" fill="#102941" stroke="#2D678B"/>
+ <path d="m310 444 251-145v-29L310 414v30Z" fill="#0C2037"/><path d="m82 299 228 145v-30L82 270v29Z" fill="#1A3C5A"/>
+ <!-- factory buildings -->
+ <path d="m145 270 0-112 82-47 0 111-82 48Z" fill="url(#steel)" stroke="#5AA2C1"/>
+ <path d="m227 222 0-111 61-34 0 111-61 34Z" fill="#1A3C5B" stroke="#5AA2C1"/>
+ <path d="m227 111 61-34 55 32-61 35-55-33Z" fill="#2C6683" stroke="#6DC6E2"/>
+ <path d="m145 158 82-47 55 32-82 48-55-33Z" fill="#32718D" stroke="#6DC6E2"/>
+ <path d="m288 188 0-74 95-54 0 74-95 54Z" fill="#1C425F" stroke="#61A7C5"/>
+ <path d="m288 114 95-54 63 37-95 55-63-38Z" fill="#36718E" stroke="#78CDE6"/>
+ <path d="M168 178v50M190 165v50M250 139v58M309 123v48M337 107v48" stroke="#8EEBFA" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+ <!-- conveyor and stations -->
+ <path d="m134 301 175-101 161 93-176 102-160-94Z" fill="#183B57" stroke="#5BA6C8" stroke-width="2"/>
+ <path d="m151 300 157-91 145 83-158 92-144-84Z" fill="#10243B" stroke="#4C94B8"/>
+ <path d="m151 300 144 84v15l-144-84V300ZM295 384l158-92v15l-158 92v-15Z" fill="#275471"/>
+ <path d="m179 300 128 74 116-67" stroke="#72D9EE" stroke-width="3" stroke-dasharray="8 8"/>
+ <rect x="212" y="265" width="44" height="45" rx="5" fill="#285C79" stroke="#72D2E9"/><rect x="218" y="271" width="32" height="24" rx="3" fill="#0D2034"/><circle cx="234" cy="301" r="3" fill="#68E0C7"/>
+ <rect x="330" y="250" width="44" height="45" rx="5" fill="#285C79" stroke="#72D2E9"/><rect x="336" y="256" width="32" height="24" rx="3" fill="#0D2034"/><circle cx="352" cy="286" r="3" fill="#68E0C7"/>
+ <rect x="436" y="214" width="108" height="73" rx="12" fill="#112B45" stroke="#5BA9CC" stroke-width="1.5"/>
+ <rect x="450" y="228" width="80" height="10" rx="5" fill="#69DDF3"/><path d="M452 269v-9l13-8 12 5 13-18 13 5 13-12" stroke="#68E0C7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M489 214v-41h54" stroke="#70D8F1" stroke-width="2" stroke-dasharray="5 5"/><rect x="500" y="139" width="104" height="35" rx="9" fill="#173A57" stroke="#58A6C9"/><text x="552" y="161" text-anchor="middle" fill="#C6F0FC" font-family="monospace" font-size="11">MES LIVE</text>
+ <circle cx="149" cy="126" r="24" fill="#163C58" stroke="#69CDE8"/><path d="M137 126h24M149 114v24" stroke="#73E0F2" stroke-width="3" stroke-linecap="round"/><circle cx="149" cy="126" r="35" stroke="#5AD0ED" stroke-opacity=".35" stroke-dasharray="4 7"/>
+ <path d="M173 126h24v-14" stroke="#67D7ED" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>
