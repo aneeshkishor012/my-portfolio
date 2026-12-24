@@ -1,0 +1,13 @@
+[
+  {
+    "slug": "inside-the-smart-factory",
+    "title": "Inside the Smart Factory",
+    "description": "A 30-day journey into Manufacturing IT — from factory operations to MES, ERP, quality, automation and connected manufacturing systems.",
+    "category": "manufacturing-it",
+    "coverImage": "/blog/inside-the-smart-factory/series-cover.webp",
+    "coverImageAlt": "Illustrative smart factory with electronics assembly staff, machinery and an automated production line",
+    "status": "ongoing",
+    "plannedDays": 30,
+    "featured": true
+  }
+]

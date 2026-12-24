@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function Breadcrumb({current,series}:{current:string;series?:{title:string;href:string}}){return <nav className="blog-crumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span>{current==='Blog'?<span aria-current="page">Blog</span>:<><Link href="/blog/">Blog</Link><span aria-hidden="true">/</span>{series&&<><Link href={series.href}>{series.title}</Link><span aria-hidden="true">/</span></>}<span aria-current="page">{current}</span></>}</nav>}

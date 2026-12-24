@@ -30,7 +30,7 @@ export default function About() {
                         className="text-lg leading-relaxed"
                         style={{ color: "var(--subtext-color)" }}
                     >
-                        Hey there 👋 I'm{" "}
+                        Hey there 👋 I&apos;m{" "}
                         <strong
                             style={{ color: "var(--text-color)" }}
                             className="font-semibold"

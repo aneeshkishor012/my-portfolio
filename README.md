@@ -42,3 +42,7 @@ Feel free to reach out to me:
 🎯 Goals
 
 I’m eager to dive deeper into the world of React and React Native, exploring new possibilities and creating impactful applications.
+
+## Blog
+
+The portfolio now includes a file-based blog and article series. See [BLOG-GUIDE.md](BLOG-GUIDE.md) for authoring, local preview, Medium cross-posting, tests and GitHub Pages deployment. Days 01–30 are private local drafts, not public pages.

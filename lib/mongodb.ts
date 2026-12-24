@@ -1,4 +1,4 @@
-import mongoose from "mongoose";
+import type mongoose from "mongoose";
 
 const MONGODB_URI = process.env.MONGODB_URI;
 
@@ -7,7 +7,9 @@ if (!MONGODB_URI) {
 }
 
 // Use a global variable to cache the connection across hot reloads
-let cached = (global as any).mongoose || { conn: null, promise: null };
+type Cache = { conn: typeof mongoose | null; promise: Promise<typeof mongoose> | null };
+const globalCache = globalThis as typeof globalThis & { mongoose?: Cache };
+const cached: Cache = globalCache.mongoose || { conn: null, promise: null };
 
 export async function connectDB() {
     // If no MongoDB URI, skip the connection (e.g., static build)
@@ -32,6 +34,6 @@ export async function connectDB() {
     }
 
     cached.conn = await cached.promise;
-    (global as any).mongoose = cached;
+    globalCache.mongoose = cached;
     return cached.conn;
 }

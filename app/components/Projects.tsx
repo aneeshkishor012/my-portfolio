@@ -1,9 +1,8 @@
 "use client";
-import { useEffect, useState } from "react";
 import { defaultProjects } from "../staticData/projects";
 
 export default function Projects() {
-    const [projects, setProjects] = useState<any[]>(defaultProjects);
+    const projects = defaultProjects;
 
     // useEffect(() => {
     //     const fetchProjects = async () => {

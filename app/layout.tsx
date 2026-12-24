@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import "./blog/blog.css";
 import Providers from "./providers";
 import Header from "./components/Header";
 import Animations from "./components/Animations";

@@ -1,0 +1,3 @@
+import Link from 'next/link';
+import { profile } from '@/app/content';
+export default function BlogFooter(){return <footer className="site-footer"><div className="mx-auto flex max-w-6xl flex-col justify-between gap-3 px-5 py-8 text-sm md:flex-row md:px-8"><Link href="/" className="font-semibold">Aneesh Kishor K<span className="text-accent">.</span></Link><div className="flex flex-wrap gap-4"><Link href="/blog/">Blog</Link><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn</a><a href="https://medium.com/@aneeshkishor012" target="_blank" rel="noreferrer">Medium</a></div><span className="font-mono text-xs text-mute">© 2026 · REACT · TYPESCRIPT · MES</span></div></footer>}

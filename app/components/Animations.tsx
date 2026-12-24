@@ -2,14 +2,18 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
+import { usePathname } from "next/navigation";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 const all = <T extends HTMLElement>(sel: string) => gsap.utils.toArray<T>(sel);
-const sections = ["about", "focus", "work", "experience", "projects", "skills", "contact"];
+const sections = ["about", "focus", "work", "experience", "projects", "skills", "blog", "contact"];
 
 export default function Animations() {
+  const pathname=usePathname();
   useGSAP(() => {
-    sections.forEach((id) => ScrollTrigger.create({
+    const home = !!document.querySelector("#top");
+    all<HTMLAnchorElement>("[data-nav]").forEach(a=>a.toggleAttribute("data-active", !home && a.dataset.nav==="blog" && pathname.startsWith("/blog")));
+    sections.filter(id => home && document.getElementById(id)).forEach((id) => ScrollTrigger.create({
       trigger: `#${id}`,
       start: "top 42%",
       end: "bottom 42%",
@@ -21,6 +25,7 @@ export default function Animations() {
     const media = gsap.matchMedia();
     media.add("(prefers-reduced-motion: no-preference)", () => {
       // Keep the profile image visible from the first paint. Only decorative movement is enhanced.
+      if (home) {
       gsap.fromTo(".hero-copy-block > *", { y: 16, opacity: 0.65 }, {
         y: 0, opacity: 1, duration: 0.65, stagger: 0.08, ease: "power2.out", delay: 0.08,
       });
@@ -33,6 +38,7 @@ export default function Animations() {
         scrollTrigger: { trigger: "#top", start: "top top", end: "bottom top", scrub: true },
       });
 
+      }
       // Reveal elements as they enter, without hiding content when JavaScript is unavailable.
       ScrollTrigger.batch("[data-reveal]", {
         start: "top 90%",
@@ -59,7 +65,7 @@ export default function Animations() {
         });
       });
 
-      gsap.fromTo("[data-line]", { scaleY: 0 }, {
+      if(document.querySelector("[data-line]")) gsap.fromTo("[data-line]", { scaleY: 0 }, {
         scaleY: 1,
         ease: "none",
         scrollTrigger: { trigger: "[data-line-wrap]", start: "top 65%", end: "bottom 65%", scrub: true },
@@ -72,7 +78,7 @@ export default function Animations() {
     });
 
     return () => media.revert();
-  }, []);
+  }, {dependencies:[pathname],revertOnUpdate:true});
 
   return null;
 }

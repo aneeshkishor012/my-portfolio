@@ -41,7 +41,7 @@ export default function Hero() {
                 transition={{ duration: 0.6 }}
                 className="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight"
             >
-                Hi, I'm{" "}
+                Hi, I&apos;m{" "}
                 <span className="text-blue-500 dark:text-blue-400">Aneesh Kishor K</span> 👋
             </motion.h1>
 

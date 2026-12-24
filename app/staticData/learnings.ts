@@ -1,10 +1,9 @@
+import type { CSSProperties } from "react";
 import { IconType } from "react-icons";
 import { DiMongodb } from "react-icons/di";
 import { FaCamera, FaMapMarkerAlt } from "react-icons/fa";
-import { FaBluetooth, FaNodeJs, FaReact } from "react-icons/fa6";
-import { IoLogoVercel } from "react-icons/io5";
+import { FaBluetooth, FaNodeJs } from "react-icons/fa6";
 import { SiSupabase } from "react-icons/si";
-import { TbBrandVercel, TbBrandVercelFilled } from "react-icons/tb";
 
 type Learning = {
     title?: string;
@@ -12,7 +11,7 @@ type Learning = {
     link: string;
     image?: string;
     icon?: IconType;
-    imageStyle?: any;
+    imageStyle?: CSSProperties;
 };
 
 export const defaultLearnings: Learning[] = [

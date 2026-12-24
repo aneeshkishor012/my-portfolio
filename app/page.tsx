@@ -15,6 +15,7 @@ import {
   MoveUpRight,
 } from "lucide-react";
 import Contact from "./components/Contact";
+import HomeBlogSection from "./components/blog/HomeBlogSection";
 import StatusChip from "./components/StatusChip";
 import { profile, experience, projects, skills } from "./content";
 
@@ -111,7 +112,7 @@ export default function Home() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a className="button-primary" href="#projects">Explore selected work <ArrowUpRight size={16} /></a>
-              <a className="button-secondary" href={profile.resume} download>Download resume <ArrowDown size={15} /></a>
+              <a className="button-secondary" href={basePath + profile.resume} download>Download resume <ArrowDown size={15} /></a>
             </div>
             <div className="hero-socials mt-8 flex items-center gap-3">
               <a aria-label="GitHub" className="social-link" href={profile.github} target="_blank" rel="noreferrer"><Github size={17} /></a>
@@ -147,9 +148,9 @@ export default function Home() {
               <div className="data-panel-bottom"><span>APPLICATION LAYER</span><b>FRONTEND → MES</b></div>
             </div>
             <div className="hero-factory-art" aria-hidden="true">
-              <Image src="/illustrations/smart-factory.svg" alt="" width={150} height={105} />
+              <Image src={basePath + "/illustrations/smart-factory.svg"} alt="" width={150} height={105} />
             </div>
-            <span className="hero-index">01 — 08 <i /> PORTFOLIO / 2026</span>
+            <span className="hero-index">01 — 09 <i /> PORTFOLIO / 2026</span>
           </div>
         </div>
 
@@ -274,6 +275,8 @@ export default function Home() {
           })}
         </div>
       </Section>
+
+      <HomeBlogSection />
 
       <section id="contact" className="contact-section scroll-mt-24">
         <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">

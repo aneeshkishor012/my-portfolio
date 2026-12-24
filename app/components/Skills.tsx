@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { defaultSkills } from "../staticData/skills";
@@ -7,7 +7,7 @@ import { defaultSkills } from "../staticData/skills";
 // ✅ Your provided defaultSkills (skills list)
 
 export default function Skills() {
-    const [skills, setSkills] = useState<any[]>(defaultSkills);
+    const skills = defaultSkills;
     const [filter, setFilter] = useState("All");
 
     // useEffect(() => {

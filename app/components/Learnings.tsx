@@ -1,12 +1,11 @@
 "use client";
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 // ✅ Import your favorite icons here
-import { FaCamera, FaMapMarkerAlt } from "react-icons/fa";
 import { defaultLearnings } from "../staticData/learnings";
 
 export default function Learnings() {
-    const [learnings, setLearnings] = useState<any[]>(defaultLearnings);
+    const learnings = defaultLearnings;
 
     useEffect(() => {
         // const fetchLearnings = async () => {
@@ -60,7 +59,7 @@ export default function Learnings() {
                                     {learning.image ? (
                                         <Image
                                             src={learning.image}
-                                            alt={learning.title}
+                                            alt={learning.title??"Learning resource"}
                                             fill
                                             style={{...learning?.imageStyle}}
                                             className="object-contain"

@@ -1,0 +1,9 @@
+[
+  {"slug":"manufacturing-it","name":"Manufacturing IT","description":"Manufacturing operations, MES, ERP and planning."},
+  {"slug":"frontend","name":"Frontend Engineering","description":"React, Next.js, TypeScript and UI architecture."},
+  {"slug":"mobile","name":"Mobile Development","description":"React Native, Android and native modules."},
+  {"slug":"software-development","name":"Software Development","description":"APIs, databases, backend and system design."},
+  {"slug":"industrial-iot","name":"Industrial IoT & Automation","description":"Connected devices and industrial communication."},
+  {"slug":"testing-performance","name":"Testing & Performance","description":"Testing, debugging and optimization."},
+  {"slug":"career-learning","name":"Career & Learning","description":"Professional and technical learning."}
+]

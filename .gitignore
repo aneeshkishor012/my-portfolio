@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local unpublished articles and assets (not included in public builds)
+/private-drafts/
+!/.env.example
+
+/test-results/
+/playwright-report/

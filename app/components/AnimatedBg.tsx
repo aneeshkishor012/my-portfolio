@@ -43,10 +43,10 @@ function AnimatedBg() {
                     className="absolute rounded-full blur-3xl"
                     style={{
                         background: `radial-gradient(circle at center, ${colors[i % colors.length]} 0%, transparent 70%)`,
-                        width: `${Math.random() * 350 + 200}px`,
-                        height: `${Math.random() * 350 + 200}px`,
-                        top: `${Math.random() * 100}%`,
-                        left: `${Math.random() * 100}%`,
+                        width: `${((i * 137) % 350) + 200}px`,
+                        height: `${((i * 103) % 350) + 200}px`,
+                        top: `${(i * 37) % 100}%`,
+                        left: `${(i * 61) % 100}%`,
                         opacity: isDark ? 0.7 : 0.9,
                     }}
                     animate={{
