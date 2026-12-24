@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://aneeshkishor012.github.io/my-portfolio/sitemap.xml

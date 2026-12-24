@@ -1,0 +1,7 @@
+:HL["/my-portfolio/_next/static/chunks/3ojwbrzqt9xmb.css","style"]
+:HL["/my-portfolio/_next/static/media/53897e768d329f66-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/my-portfolio/_next/static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"understanding-the-shop-floor-machines-and-workstations","s":["series"]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"blog","h":262240,"c":"$Q2"}]]
+0:{"b":"Vp8qXTN5voTeALxrEZ7bJ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
