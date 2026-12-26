@@ -5,4 +5,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"inside-the-smart-factory","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"series","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":262240,"c":"$Q2"}]]
-0:{"b":"uoHggEfDRkdFvrH5rlPfy","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"IYOi-bRCNITrekUsiNRzf","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
